@@ -20,11 +20,19 @@
   display: grid;
   grid-template-columns: auto 1fr;
 }
+@media(max-width: 768px) {
+  #root {
+    grid-template-columns: 1fr;
+  }
+}
 body {
   min-height: 100vh;
   min-height: 100dvh;
   background-color: var(--bg-color);
   font-family: Arial, Helvetica, sans-serif;
+}
+main {
+  margin: 10px;
 }
 h1, h3, h5, b {
   color: var(--main-color);

@@ -57,11 +57,14 @@
         
 
         li {
+            span {
+                margin-left: 5px;
+            }
+            
             svg {
                 width: 32px;
                 height: 32px;
                 color: var(--text-color);
-                margin-right: 5px;
             }
         }
     }
@@ -99,6 +102,44 @@
         &.rotate {
             rotate: -180deg;
             transform: translateX(7px);
+        }
+    }
+}
+
+@media(max-width: 768px) {
+    #nav-bar {
+        height: 60px;
+        width: 100%;
+        border-right: none;
+        border-top: 1px solid var(--text-color);
+        padding: 0;
+        position: fixed;
+        top: unset;
+        bottom: 0;
+
+        > ul {
+            padding: 0;
+            display: grid;
+            grid-auto-columns: 60px;
+            grid-auto-flow: column;
+            align-items: center;
+            overflow-x: scroll;
+            
+            li {
+                height: 100%;
+            }
+
+            a {
+                width: 60px;
+                height: 60px;
+                padding: 0;
+                border-radius: 0;
+                justify-content: center;
+            }
+        }
+
+        ul li span, ul li:first-child {
+            display: none;
         }
     }
 }
