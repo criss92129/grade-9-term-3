@@ -4,7 +4,9 @@ import "./AP.css";
 function AP() {
     return (
         <>
-            <Nav path="ap" />
+            <title>AP</title>
+            
+            <Nav page="ap" />
             <main>AP</main>
         </>
     );

@@ -4,7 +4,9 @@ import "./MAPEH.css";
 function MAPEH() {
     return (
         <>
-            <Nav path="mapeh" />
+            <title>MAPEH</title>
+
+            <Nav page="mapeh" />
             <main>MAPEH</main>
         </>
     );

@@ -4,7 +4,9 @@ import "./English.css"
 function English() {
     return (
         <>
-            <Nav path="english" />
+            <title>English</title>
+            
+            <Nav page="english" />
             <main>English</main>
         </>
     );

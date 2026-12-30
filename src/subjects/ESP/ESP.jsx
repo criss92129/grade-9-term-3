@@ -4,7 +4,9 @@ import "./ESP.css";
 function ESP() {
     return (
         <>
-            <Nav path="esp" />
+            <title>ESP</title>
+
+            <Nav page="esp" />
             <main>ESP</main>
         </>
     );

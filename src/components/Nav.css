@@ -51,13 +51,21 @@
             }
         }
 
-        li.active svg {
-            color: var(--main-color);
+        li.active {
+            span {
+                color: var(--main-color);
+                margin-left: 5px;
+            }
+
+            svg {
+                color: var(--main-color);
+            }
         }
         
 
         li {
             span {
+                color: var(--text-color);
                 margin-left: 5px;
             }
             

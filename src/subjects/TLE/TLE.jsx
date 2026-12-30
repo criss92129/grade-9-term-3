@@ -4,7 +4,9 @@ import "./TLE.css";
 function TLE() {
     return (
         <>
-            <Nav path="tle" />
+            <title>TLE</title>
+
+            <Nav page="tle" />
             <main>TLE</main>
         </>
     );

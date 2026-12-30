@@ -4,7 +4,9 @@ import "./Science.css"
 function Science() {
     return (
         <>
-            <Nav path="science" />
+            <title>Science</title>
+
+            <Nav page="science" />
             <main>Science</main>
         </>
     );

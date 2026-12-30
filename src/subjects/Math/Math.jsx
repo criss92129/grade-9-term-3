@@ -4,7 +4,9 @@ import "./Math.css";
 function Math() {
     return (
         <>
-            <Nav path="math" />
+            <title>Math</title>
+
+            <Nav page="math" />
             <main>Math</main>
         </>
     );

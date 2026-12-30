@@ -4,7 +4,9 @@ import "./Robotics.css"
 function Robotics() {
     return (
         <>
-            <Nav path="robotics" />
+            <title>Robotics</title>
+
+            <Nav page="robotics" />
             <main>Robotics</main>
         </>
     );

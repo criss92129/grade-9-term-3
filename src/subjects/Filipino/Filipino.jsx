@@ -4,7 +4,9 @@ import "./Filipino.css";
 function Filipino() {
     return (
         <>
-            <Nav path="filipino" />
+            <title>Filipino</title>
+
+            <Nav page="filipino" />
             <main>Filipino</main>
         </>
     );
