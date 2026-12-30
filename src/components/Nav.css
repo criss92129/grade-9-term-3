@@ -16,8 +16,12 @@
         width: 72px;
     }
 
-    #toggleButton.close {
-        transform: scale(.6) translateX(-30px);
+    #toggleButton {
+        transition: all 0.3s ease;
+
+        &.rotate {
+            transform: rotate(-180deg) translateX(7px);
+        }
     }
 
     ul {
@@ -102,15 +106,6 @@
 
     svg {
         flex-shrink: 0;
-    }
-
-    #toggleButton {
-        transition: all 0.3s ease;
-
-        &.rotate {
-            rotate: -180deg;
-            transform: translateX(7px);
-        }
     }
 }
 
