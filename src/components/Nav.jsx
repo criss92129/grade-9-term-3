@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { useState } from "react";
+import { useNav } from "./NavContext";
 import logo from "./../assets/check-point.png";
 import "./Nav.css";
 
@@ -8,18 +8,18 @@ import "./Nav.css";
  * @returns 
  */
 function Nav({ page }) {
-    const [state, setState] = useState(false);
+    const { isOpen, setIsOpen } = useNav();
 
     function toggleNav() {
-        setState(state ? false : true);
+        setIsOpen(!isOpen);
     }
 
     return (
-        <nav id="nav-bar" className={state ? "close" : ""}>
+        <nav id="nav-bar" className={isOpen ? "close" : ""}>
             <ul>
                 <li>
-                    <img src={logo} id="logo" className={state ? "close" : ""} />
-                    <button id="toggleButton" className={state ? "rotate" : ""} onClick={toggleNav}>
+                    <img src={logo} id="logo" className={isOpen ? "close" : ""} />
+                    <button id="toggleButton" className={isOpen ? "rotate" : ""} onClick={toggleNav}>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
                             <path d="M11,18L5,12l6-6l1.4,1.4L7.83,12l4.58,4.6L11,18Zm6.6,0l-6-6l6-6L19,7.4L14.43,12L19,16.6L17.6,18Z"/>
                         </svg>

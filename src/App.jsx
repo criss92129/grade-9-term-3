@@ -9,6 +9,7 @@ import Robotics from "./subjects/Robotics/Robotics";
 import Science from "./subjects/Science/Science";
 import English from "./subjects/English/English";
 import Nav from "./components/Nav";
+import NavProvider from "./components/NavProvider";
 import "./App.css";
 
 function App() {
@@ -17,18 +18,20 @@ function App() {
       <title>Term 3</title>
 
       <HashRouter>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/math" element={<Math />} />
-          <Route path="/esp" element={<ESP />} />
-          <Route path="/filipino" element={<Filipino />} />
-          <Route path="/tle" element={<TLE />} />
-          <Route path="/ap" element={<AP />} />
-          <Route path="/mapeh" element={<MAPEH />} />
-          <Route path="/robotics" element={<Robotics />} />
-          <Route path="/science" element={<Science />} />
-          <Route path="/english" element={<English />} />
-        </Routes>
+        <NavProvider>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/math" element={<Math />} />
+            <Route path="/esp" element={<ESP />} />
+            <Route path="/filipino" element={<Filipino />} />
+            <Route path="/tle" element={<TLE />} />
+            <Route path="/ap" element={<AP />} />
+            <Route path="/mapeh" element={<MAPEH />} />
+            <Route path="/robotics" element={<Robotics />} />
+            <Route path="/science" element={<Science />} />
+            <Route path="/english" element={<English />} />
+          </Routes>
+        </NavProvider>
       </HashRouter>
     </>
   );
