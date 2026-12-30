@@ -3,6 +3,10 @@ import { useState } from "react";
 import logo from "./../assets/check-point.png";
 import "./Nav.css";
 
+/**
+ * @param {{ page: string }} props 
+ * @returns 
+ */
 function Nav({ page }) {
     const [state, setState] = useState(false);
 
