@@ -32,11 +32,9 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 main {
-  color: var(--main-color);
-  font-weight: bold;
   margin: 10px;
 }
-h1, h3, h5, b {
+h1, h3, h5, b, span {
   color: var(--main-color);
 }
 h2, h4, h6 {
@@ -47,7 +45,6 @@ p, pre, li {
   color: var(--text-color);
 }
 span  {
-  color: var(--main-color);
   font-weight: bold;
 }
 small {

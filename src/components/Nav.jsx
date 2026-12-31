@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { useRef, useLayoutEffect } from "react";
 import { useNav } from "./NavContext";
 import logo from "./../assets/check-point.png";
 import "./Nav.css";
@@ -8,15 +9,27 @@ import "./Nav.css";
  * @returns 
  */
 function Nav({ page }) {
-    const { isOpen, setIsOpen } = useNav();
+    const { isOpen, setIsOpen, scrollLeftRef } = useNav();
+    /** @type {React.RefObject<HTMLUListElement | null>} */
+    const listRef = useRef(null);
+
+    useLayoutEffect(() => {
+        if (listRef.current) 
+            listRef.current.scrollLeft = scrollLeftRef.current;
+    }, [isOpen, scrollLeftRef]);
 
     function toggleNav() {
         setIsOpen(!isOpen);
     }
 
+     /** @param {React.UIEvent<HTMLUListElement>} e */
+    function handleScroll(e) {
+        scrollLeftRef.current = e.currentTarget.scrollLeft;
+    }
+
     return (
         <nav id="nav-bar" className={isOpen ? "close" : ""}>
-            <ul>
+            <ul ref={listRef} onScroll={handleScroll}>
                 <li>
                     <img src={logo} id="logo" className={isOpen ? "close" : ""} />
                     <button id="toggleButton" className={isOpen ? "rotate" : ""} onClick={toggleNav}>
@@ -51,13 +64,7 @@ function Nav({ page }) {
                 </li>
                 <li className={page === "filipino" ? "active" : ""}>
                     <Link to="/filipino" className="link">
-                        <svg
-                            xmlns="http://w3.org"
-                            viewBox="-100 -100 200 200"
-                            width="48"
-                            height="48"
-                            fill="currentColor"
-                            >
+                        <svg xmlns="http://w3.org" viewBox="-100 -100 200 200" width="48" height="48" fill="currentColor">
                             <circle cx="0" cy="0" r="45" />
 
                             <g id="ray-bundle">
@@ -131,20 +138,20 @@ function Nav({ page }) {
                         <span>MAPEH</span>
                     </Link>
                 </li>
-                <li className={page === "science" ? "active" : ""}>
-                    <Link to="/science" className="link">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
-                            <path d="M5,21q-1.27,0-1.81-1.14t0.26-2.11L9,11V5H8Q7.58,5 7.29,4.71T7,4Q7,3.57 7.29,3.29T8,3h8q0.43,0 0.71,0.29T17,4q0,0.42-0.29,0.71T16,5H15v6l5.55,6.75q0.8,0.98 0.26,2.11Q20.28,21 19,21H5Zm0-2H19l-6-7.3V5H11v6.7L5,19Zm7-7Z"/>
-                        </svg>
-                        <span>Science</span>
-                    </Link>
-                </li>
                 <li className={page === "robotics" ? "active" : ""}>
                     <Link to="/robotics" className="link">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
                             <path d="M4,15q-1.25,0-2.13-0.88T1,12T1.88,9.88T4,9V7Q4,6.18 4.59,5.59T6,5H9Q9,3.75 9.88,2.88T12,2t2.13,0.88T15,5h3q0.82,0 1.41,0.59Q20,6.18 20,7V9q1.25,0 2.13,0.88T23,12t-0.88,2.13T20,15v4q0,0.82-0.59,1.41T18,21H6q-0.82,0-1.41-0.59T4,19V15Zm6.06-2.44q0.44-0.44 0.44-1.06t-0.44-1.06T9,10T7.94,10.44T7.5,11.5t0.44,1.06T9,13t1.06-0.44Zm6,0q0.44-0.44 0.44-1.06t-0.44-1.06T15,10t-1.06,0.44T13.5,11.5t0.44,1.06T15,13t1.06-0.44ZM8,17h8V15H8v2ZM6,19H18V7H6V19Zm6-6Z"/>
                         </svg>
                         <span>Robotics</span>
+                    </Link>
+                </li>
+                <li className={page === "science" ? "active" : ""}>
+                    <Link to="/science" className="link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
+                            <path d="M5,21q-1.27,0-1.81-1.14t0.26-2.11L9,11V5H8Q7.58,5 7.29,4.71T7,4Q7,3.57 7.29,3.29T8,3h8q0.43,0 0.71,0.29T17,4q0,0.42-0.29,0.71T16,5H15v6l5.55,6.75q0.8,0.98 0.26,2.11Q20.28,21 19,21H5Zm0-2H19l-6-7.3V5H11v6.7L5,19Zm7-7Z"/>
+                        </svg>
+                        <span>Science</span>
                     </Link>
                 </li>
                 <li className={page === "english" ? "active" : ""}>

@@ -4,6 +4,8 @@ export const NavContext = createContext({
   isOpen: false,
   /** @type {React.Dispatch<React.SetStateAction<boolean>>} */
   setIsOpen: () => {},
+  /** @type {React.MutableRefObject<number>} */
+  scrollLeftRef: { current: 0 },
 });
 
 export function useNav() {

@@ -1,20 +1,32 @@
+#header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  svg {
+    color: var(--main-color);
+    width: 35px;
+    height: 35px;
+  }
+}
+
 @media(max-width: 768px) {
   h1 {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
   h2 {
-    font-size: 1.4rem;
+    font-size: 1.15rem;
   }
   h3 {
-    font-size: 1.3rem;
+    font-size: 1.05rem;
   }
   h4 {
-    font-size: 1.2rem;
+    font-size: 0.95rem;
   }
   h5 {
-    font-size: 1.1rem;
+    font-size: 0.85rem;
   }
   h6, p {
-    font-size: 1rem;
+    font-size: 0.75rem;
   }
 }
