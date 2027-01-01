@@ -15,6 +15,7 @@ function Nav({ page }) {
 
     useEffect(() => {
         document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("darkmode", theme);
     }, [theme]);
 
     useLayoutEffect(() => {
