@@ -27,6 +27,14 @@
       .day {
         margin: 20px 0;
       }
+
+      &#week2, &#week3 {
+        display: none;
+      }
+    }
+
+    &#summative2, &#summative3 {
+      display: none;
     }
   }
 }
