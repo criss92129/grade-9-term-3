@@ -7,20 +7,43 @@
     position: sticky;
     top: 0;
     align-self: start;
-    transition: 0.3s ease-in-out;
     overflow: hidden;
     text-wrap: nowrap;
+
+    #toggleThemeMobile {
+        display: none;
+    }
 
     &.close {
         padding: 5px;
         width: 72px;
     }
 
-    #toggleButton {
-        transition: all 0.3s ease;
+    #toggleButton.rotate {
+        transform: rotate(-180deg) translateX(7px);
+    }
 
-        &.rotate {
-            transform: rotate(-180deg) translateX(7px);
+    #toggleTheme.rotate {
+        transform: translateX(-7px);
+    }
+
+    #toggleTheme {
+        .icon {
+            position: absolute;
+            transition:
+                opacity 0.3s ease,
+                transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+            pointer-events: none;
+
+            &.active {
+                opacity: 1;
+                transform: rotate(0deg) scale(1);
+            }
+
+            &.inactive {
+                opacity: 0;
+                transform: rotate(90deg) scale(0.5);
+            }
         }
     }
 
@@ -33,10 +56,15 @@
             align-items: center;
             margin-bottom: 16px;
 
+            #buttons {
+                display: flex;
+                flex-direction: column;
+            }
+
             #logo {
                 width: 100px;
                 height: 100px;
-                margin-right: 78px;
+                margin-right: 68px;
             }
 
             button {
@@ -92,9 +120,6 @@
     }
 
     .link {
-        transition: background-color 0.3s ease;
-        
-
         &:hover {
             background-color: var(--ui-hover-color);
         }
@@ -120,6 +145,11 @@
         top: unset;
         bottom: 0;
 
+        &.close {
+            padding: 0;
+            width: 100%;
+        }
+
         > ul {
             padding: 0;
             display: grid;
@@ -132,12 +162,38 @@
                 height: 100%;
             }
 
-            a {
+            a, #toggleThemeMobile {
                 width: 60px;
                 height: 60px;
                 padding: 0;
                 border-radius: 0;
                 justify-content: center;
+            }
+
+            #toggleThemeMobile {
+                position: relative;
+                display: flex;
+                border: none;
+                background-color: var(--secondary-bg-color);
+                align-items: center;
+
+                .icon {
+                    position: absolute;
+                    transition:
+                        opacity 0.3s ease,
+                        transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+                    pointer-events: none;
+
+                    &.active {
+                        opacity: 1;
+                        transform: rotate(0deg) scale(1);
+                    }
+
+                    &.inactive {
+                        opacity: 0;
+                        transform: rotate(90deg) scale(0.5);
+                    }
+                }
             }
         }
 

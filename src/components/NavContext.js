@@ -6,6 +6,9 @@ export const NavContext = createContext({
   setIsOpen: () => {},
   /** @type {React.MutableRefObject<number>} */
   scrollLeftRef: { current: 0 },
+  theme: "light",
+  /** @type {React.Dispatch<React.SetStateAction<string>>} */
+  setTheme: () => {}
 });
 
 export function useNav() {

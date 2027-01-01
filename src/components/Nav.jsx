@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { useRef, useLayoutEffect } from "react";
+import { useRef, useLayoutEffect, useEffect } from "react";
 import { useNav } from "./NavContext";
 import logo from "./../assets/check-point.png";
 import "./Nav.css";
@@ -9,14 +9,22 @@ import "./Nav.css";
  * @returns 
  */
 function Nav({ page }) {
-    const { isOpen, setIsOpen, scrollLeftRef } = useNav();
+    const { isOpen, setIsOpen, scrollLeftRef, theme, setTheme } = useNav();
     /** @type {React.RefObject<HTMLUListElement | null>} */
     const listRef = useRef(null);
+
+    useEffect(() => {
+        document.documentElement.setAttribute("data-theme", theme);
+    }, [theme]);
 
     useLayoutEffect(() => {
         if (listRef.current) 
             listRef.current.scrollLeft = scrollLeftRef.current;
     }, [isOpen, scrollLeftRef]);
+
+    const toggleTheme = () => {
+        setTheme((prev) => (prev === "light" ? "dark" : "light"));
+    };
 
     function toggleNav() {
         setIsOpen(!isOpen);
@@ -32,9 +40,29 @@ function Nav({ page }) {
             <ul ref={listRef} onScroll={handleScroll}>
                 <li>
                     <img src={logo} id="logo" className={isOpen ? "close" : ""} />
-                    <button id="toggleButton" className={isOpen ? "rotate" : ""} onClick={toggleNav}>
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
-                            <path d="M11,18L5,12l6-6l1.4,1.4L7.83,12l4.58,4.6L11,18Zm6.6,0l-6-6l6-6L19,7.4L14.43,12L19,16.6L17.6,18Z"/>
+                    <div id="buttons">
+                        <button id="toggleTheme" className={isOpen ? "rotate" : ""} onClick={toggleTheme}>
+                            <svg className={`icon ${theme === "light" ? "active" : "inactive"}`} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3">
+                                <path d="M14.13,14.13Q15,13.25 15,12T14.13,9.88T12,9T9.88,9.88T9,12t0.88,2.13T12,15t2.13-0.88ZM8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7ZM12,12Z"/>
+                            </svg>
+                            <svg className={`icon ${theme === "light" ? "inactive" : "active"}`} viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3">
+                                <path d="M12,21q-3.75,0-6.38-2.63T3,12T5.63,5.63T12,3q0.35,0 0.69,0.02q0.34,0.02 0.66,0.07q-1.03,0.73-1.64,1.89T11.1,7.5q0,2.25 1.57,3.82T16.5,12.9q1.38,0 2.53-0.61t1.88-1.64q0.05,0.33 0.07,0.66T21,12q0,3.75-2.63,6.38T12,21Zm0-2q2.2,0 3.95-1.21t2.55-3.16q-0.5,0.13-1,0.2t-1,0.08q-3.07,0-5.24-2.16Q9.1,10.58 9.1,7.5q0-0.5 0.08-1t0.2-1Q7.43,6.3 6.21,8.05T5,12q0,2.9 2.05,4.95T12,19Zm-0.25-6.75Z"/>
+                            </svg>
+                        </button>
+                        <button id="toggleButton" className={isOpen ? "rotate" : ""} onClick={toggleNav}>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="currentColor">
+                                <path d="M11,18L5,12l6-6l1.4,1.4L7.83,12l4.58,4.6L11,18Zm6.6,0l-6-6l6-6L19,7.4L14.43,12L19,16.6L17.6,18Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </li>
+                <li>
+                    <button id="toggleThemeMobile" onClick={toggleTheme}>
+                        <svg className={`icon ${theme === "light" ? "active" : "inactive"}`} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3">
+                            <path d="M14.13,14.13Q15,13.25 15,12T14.13,9.88T12,9T9.88,9.88T9,12t0.88,2.13T12,15t2.13-0.88ZM8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7ZM12,12Z"/>
+                        </svg>
+                        <svg className={`icon ${theme === "light" ? "inactive" : "active"}`} viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3">
+                            <path d="M12,21q-3.75,0-6.38-2.63T3,12T5.63,5.63T12,3q0.35,0 0.69,0.02q0.34,0.02 0.66,0.07q-1.03,0.73-1.64,1.89T11.1,7.5q0,2.25 1.57,3.82T16.5,12.9q1.38,0 2.53-0.61t1.88-1.64q0.05,0.33 0.07,0.66T21,12q0,3.75-2.63,6.38T12,21Zm0-2q2.2,0 3.95-1.21t2.55-3.16q-0.5,0.13-1,0.2t-1,0.08q-3.07,0-5.24-2.16Q9.1,10.58 9.1,7.5q0-0.5 0.08-1t0.2-1Q7.43,6.3 6.21,8.05T5,12q0,2.9 2.05,4.95T12,19Zm-0.25-6.75Z"/>
                         </svg>
                     </button>
                 </li>

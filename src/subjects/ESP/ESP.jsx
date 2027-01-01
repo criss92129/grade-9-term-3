@@ -14,6 +14,224 @@ function ESP() {
                         <path d="M1,21V17q0-0.85 0.59-1.43T3,15H6.28q0.5,0 0.95,0.25t0.72,0.67q0.73,0.97 1.79,1.53T12,18q1.23,0 2.29-0.55t1.76-1.53q0.32-0.42 0.76-0.67T17.73,15H21q0.85,0 1.43,0.57T23,17v4H16V18.73q-0.88,0.63-1.89,0.95T12,20q-1.07,0-2.1-0.34T8,18.7V21H1Zm3-7q-1.25,0-2.13-0.88T1,11Q1,9.73 1.88,8.86T4,8Q5.28,8 6.14,8.86Q7,9.73 7,11q0,1.25-0.86,2.13T4,14Zm16,0q-1.25,0-2.13-0.88T17,11q0-1.28 0.88-2.14T20,8q1.28,0 2.14,0.86Q23,9.73 23,11q0,1.25-0.86,2.13T20,14Zm-8-2q-1.7-1.55-2.78-2.61T7.55,7.55Q6.95,6.77 6.73,6.19T6.5,5q0-1.25 0.88-2.13T9.53,2q0.7,0 1.35,0.31Q11.53,2.63 12,3.15q0.48-0.52 1.13-0.84Q13.78,2 14.48,2q1.27,0 2.15,0.88T17.5,5q0,0.6-0.22,1.19q-0.23,0.59-0.83,1.36q-0.6,0.77-1.67,1.84T12,12Zm0-2.7q1.8-1.65 2.65-2.69Q15.5,5.57 15.5,5q0-0.43-0.3-0.71T14.48,4q-0.3,0-0.59,0.17T13.3,4.7L12.03,6.18L10.75,4.75q-0.35-0.4-0.64-0.58T9.53,4Q9.1,4 8.8,4.29T8.5,5q0,0.57 0.85,1.61T12,9.3Zm0,0Z"/>
                     </svg>
                 </div>
+                <div id="lessons">
+                    <div className="summative" id="summative1">
+                        <h1>— First Summative Period —</h1>
+                        <div className="week" id="week1">
+                            <h2>Week 1 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week2">
+                            <h2>Week 2 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week3">
+                            <h2>Week 3 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="summative" id="summative2">
+                        <h1>— Second Summative Period —</h1>
+                        <div className="week" id="week4">
+                            <h2>Week 4 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week5">
+                            <h2>Week 5 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week6">
+                            <h2>Week 6 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="summative" id="summative3">
+                        <h1>— Term Period —</h1>
+                        <div className="week" id="week7">
+                            <h2>Week 7 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week8">
+                            <h2>Week 8 - Lorem ipsum dolor sit amet.</h2>
+                           <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                        <div className="week" id="week9">
+                            <h2>Week 9 - Lorem ipsum dolor sit amet.</h2>
+                            <div className="day">
+                                <h3>Day 1 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 2 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 3 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 4 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                            <div className="day">
+                                <h3>Day 5 - Lorem ipsum dolor sit amet.</h3>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam cumque vero exercitationem corporis, nesciunt alias? Quo modi fuga dolore alias.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </main>
         </>
     );

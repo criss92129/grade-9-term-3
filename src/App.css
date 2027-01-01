@@ -13,6 +13,24 @@
   }
 }
 
+#lessons {
+  .summative {
+    margin: 30px 0;
+
+    &#summative1 {
+      margin-top: 0;
+    }
+
+    .week {
+      margin: 20px 0;
+
+      .day {
+        margin: 20px 0;
+      }
+    }
+  }
+}
+
 @media(max-width: 768px) {
   h1 {
     font-size: 1.25rem;
@@ -31,5 +49,17 @@
   }
   h6, p {
     font-size: 0.75rem;
+  }
+
+  main {
+    margin-bottom: 60px;
+  }
+
+  #lessons {
+    .summative {
+      h1 {
+        text-align: center;
+      }
+    }
   }
 }

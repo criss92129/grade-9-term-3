@@ -2,16 +2,27 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
+  transition: all 0.3s ease;
 }
 :root {
   --main-color: cornflowerblue;
   --secondary-color: aquamarine;
   --text-color: beige;
-  --text-hover-color: lightgray;
   --bg-color: rgb(34, 77, 92);
   --secondary-bg-color: rgb(22, 55, 66);
   --ui-color: #1e3f3f;
   --ui-hover-color: #2f5f5f;
+  --anchor-color: rgb(61, 200, 255);
+}
+:root[data-theme="dark"] {
+  --main-color: #7da6f8;
+  --secondary-color: #66d9b8;
+  --text-color: #e8e6df;
+  --bg-color: rgb(13, 27, 33);
+  --secondary-bg-color: rgb(9, 19, 24);
+  --ui-color: #14282b;
+  --ui-hover-color: #203d42;
+  --anchor-color: rgb(92, 208, 255);
 }
 #root {
   width: 100%;
@@ -51,45 +62,21 @@ small {
   /*font-size: 12px;*/
   opacity: .75;
 }
-.img-container {
-  position: relative;
-  display: inline-block;
-
-  img {
-    display: block;
-  }
-
-  &:hover .img-text {
-    display: block;
-  }
-}
-.img-text {
-  display: none;
-  position: absolute;
-  bottom: 8px;
-  left: 8px;
-  background: rgba(0,0,0,0.7);
-  color: #fff;
-  padding: 4px 8px;
-  border-radius: 4px;
-  z-index: 2;
-}
 button {
   color: var(--text-color);
   padding: 10px;
   background-color: var(--ui-color);
-  transition: background-color 0.3s;
   border: 1px solid var(--text-color);
   border-radius: 5px;
   cursor: pointer;
 
   &:hover {
-    background-color: #2f5f5f;
+    background-color: var(--ui-hover-color);
   }
 }
 a {
   text-decoration: none;
-  color:rgb(61, 200, 255);
+  color: var(--anchor-color);
 
   &:hover {
     text-decoration: underline;
@@ -106,55 +93,6 @@ thead, caption  {
   font-weight: bold;
 }
 table  {
-  background-color: #244949;
+  background-color: var(--ui-color);
   width: 50%;
-}
-/* in-general select */
-select {
-  border: 1px solid var(--text-color);
-  background: var(--bg-color);
-  padding: 10px;
-  transition: 0.4s;
-  cursor: pointer;
-  color: white;
-  appearance: base-select;
-
-  &::picker-icon {
-    color: var(--text-color);
-    transition: 0.4s rotate;
-  }
-
-  &:open::picker-icon {
-    rotate: 180deg;
-  }
-}
-/* rain */
-#rain {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 9999;
-}
-.drop {
-  position: absolute;
-  width: 2px;
-  height: 40px;
-  background: rgba(180,220,255,.35);
-
-  transform: rotate(var(--angle));
-
-  animation: fall linear forwards;
-}
-@keyframes fall {
-  from { transform: translateY(-20px) rotate(var(--angle)) }
-  to   { transform: translateY(105vh) rotate(var(--angle)) }
-}
-#darkMode {
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.7);
-  pointer-events: none;
-  z-index: 10000;
-  display: none;
 }
